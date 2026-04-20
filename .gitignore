@@ -7,7 +7,7 @@ __pycache__/
 # Virtual environment
 venv/
 env/
-
+settings.py
 # Django
 db.sqlite3
 media/
