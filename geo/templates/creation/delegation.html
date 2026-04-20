@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delegation Form</title>
+</head>
+<body>
+    <h1>Delegation Form</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ delegationform.as_p }}
+        <button type="submit">Save</button>
+    </form>
+     <a href="{% url 'home' %}">home </a>
+</body>
+</html>

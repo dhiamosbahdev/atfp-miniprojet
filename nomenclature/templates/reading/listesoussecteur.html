@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>liste des sous secteurs</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        table {
+            margin: 30px auto; /* يخليه في الوسط */
+            border-collapse: collapse;
+            width: 70%; /* حجم متوسط */
+        }
+
+        th, td {
+            border: 1px solid black; /* encadrement */
+            padding: 10px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1>liste des sous secteurs</h1>
+
+<table>
+    <tr>
+        <th>id</th>
+        <th>lb_ar</th>
+        <th>lb_fr</th>
+        <th>lb_en</th>
+        <th>created_at</th>
+        <th>updated_at</th>
+    </tr>
+
+    {% for soussecteur in soussecteurs %}
+    <tr>
+        <td>{{ soussecteur.id }}</td>
+        <td>{{ soussecteur.lb_ar }}</td>
+        <td>{{ soussecteur.lb_fr }}</td> 
+        <td>{{ soussecteur.lb_en }}</td>
+        <td>{{ soussecteur.created_at }}</td>
+        <td>{{ soussecteur.updated_at }}</td>   
+    </tr>
+    {% endfor %}
+
+</table>
+
+<a href="{% url 'home' %}">home</a>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Centre Form</title>
+</head>
+<body>
+    <h1>Centre Form</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ centreform.as_p }}
+        <button type="submit">Save</button>
+    </form>
+     <a href="{% url 'homeinscription' %}">home </a>
+</body>
+</html>

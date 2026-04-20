@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gouvernorat Form</title>
+</head>
+<body>
+    <h1>Gouvernorat Form</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ gouvernoratform.as_p }}
+        <button type="submit">Save</button>
+    </form>
+     <a href="{% url 'home' %}">home </a>
+</body>
+</html>

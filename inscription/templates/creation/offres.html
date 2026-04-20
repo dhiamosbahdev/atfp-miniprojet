@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Offres Form</title>
+</head>
+<body>
+    <h1>Offres Form</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ offresform.as_p }}
+        <button type="submit">Save</button>
+    </form>
+     <a href="{% url 'homeinscription' %}">home </a>
+</body>
+</html>
